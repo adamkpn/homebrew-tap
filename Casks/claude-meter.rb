@@ -1,11 +1,11 @@
 cask "claude-meter" do
   # Generated from packaging/homebrew/ in claude-meter by `make dist`;
   # the release workflow copies it into the tap. Edit it there, not here.
-  version "1.0.0"
-  sha256 "9c046e72df12e6a6a3991a990803ac55eeec0535234aef5bd3a18689d2c6a823"
+  version "1.1.0"
+  sha256 "8de228e158bb114562b3ae464f5262083950938ac623907cc35deb7ce67ac05f"
 
   url "https://github.com/adamkpn/claude-meter/releases/download/v#{version}/claude-meter-#{version}-macos-app.zip"
-  name "claude-meter"
+  name "Claude Meter"
   desc "Claude Code plan usage in the menu bar"
   homepage "https://github.com/adamkpn/claude-meter"
 
@@ -16,7 +16,7 @@ cask "claude-meter" do
 
   depends_on macos: :monterey
 
-  app "claude-meter.app"
+  app "Claude Meter.app"
 
   uninstall quit: "io.github.adamkpn.claude-meter"
 

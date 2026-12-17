@@ -3,8 +3,8 @@ class ClaudeMeter < Formula
   homepage "https://github.com/adamkpn/claude-meter"
   # Generated from packaging/homebrew/ in claude-meter by `make dist`;
   # the release workflow copies it into the tap. Edit it there, not here.
-  url "https://github.com/adamkpn/claude-meter/releases/download/v1.1.0/claude-meter-1.1.0-macos-universal.tar.gz"
-  sha256 "785ee8b9be0438a67a15d65d94e4a7cfce05a6b2db6c03f04d7da156fedf9e18"
+  url "https://github.com/adamkpn/claude-meter/releases/download/v1.2.0/claude-meter-1.2.0-macos-universal.tar.gz"
+  sha256 "8a1772097aeb618661260b588a25f6ce23e10b3ad5ccc2dce6399097dc659276"
 
   livecheck do
     url :stable

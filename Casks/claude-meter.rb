@@ -1,8 +1,8 @@
 cask "claude-meter" do
   # Generated from packaging/homebrew/ in claude-meter by `make dist`;
   # the release workflow copies it into the tap. Edit it there, not here.
-  version "1.1.0"
-  sha256 "8de228e158bb114562b3ae464f5262083950938ac623907cc35deb7ce67ac05f"
+  version "1.2.0"
+  sha256 "898ea30b2c389efeea0f39b152310a52fd9d96edd05f1718c6923495b2350d18"
 
   url "https://github.com/adamkpn/claude-meter/releases/download/v#{version}/claude-meter-#{version}-macos-app.zip"
   name "Claude Meter"
